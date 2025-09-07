@@ -1,0 +1,61 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="HbGREB|mP+f?^g`W|FN$" x="0" y="0"></block><block type="pxt-on-start" id="*i`K@DS/t?esHrT:.YRw" x="16" y="319"><statement name="HANDLER"><block type="device_show_leds" id="s.%[]Cr2?))$QPYOn@V2"><field name="LEDS">`
+        . . . . . 
+        . . # . . 
+        . # . # . 
+        . . # . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="d.z3A.omAgK1T~oXfF:)"><value name="pause"><shadow type="timePicker" id="6fgQZvhhiop~KtA089b["><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="emVxFBHmZFMzB0URkUcy"><field name="LEDS">`
+        # . . . . 
+        . . # . . 
+        . # . # . 
+        . . # . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="qd0wx[6}[6O8I,gGn^th"><value name="pause"><shadow type="timePicker" id="cszrLG%do`Xn_$Y+H.h5"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="9GfuQt=IzUXr7i$pMJ8{"><field name="LEDS">`
+        # # . . . 
+        # . # . . 
+        . # . # . 
+        . . # . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="P~qj}6U~9pR)#Fvr|qu#"><value name="pause"><shadow type="timePicker" id="BWGKP]U!DX[}:q8_EurO"><field name="ms">30</field></shadow></value><next><block type="device_show_leds" id="sVHc|/WO^jfw|f_{iwCm"><field name="LEDS">`
+        # # # . . 
+        # # # . . 
+        # # . # . 
+        . . # . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="5zxgOj]}]po/|Pt/ur+t"><value name="pause"><shadow type="timePicker" id="`oeSgkm[i]``97(+aylE"><field name="ms">10</field></shadow></value><next><block type="device_show_leds" id="|/ZGx^E~jcMuy;;^dX1n"><field name="LEDS">`
+        # # # # . 
+        # # . . . 
+        # . . # . 
+        # . # . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="0jQ[7!@;y9FyzLkYz~{v"><value name="pause"><shadow type="timePicker" id="=u5sh}rU?GOmz^d#Hko:"><field name="ms">2</field></shadow></value><next><block type="device_show_leds" id="iEX/mpjx2q/~Q]/15N2l"><field name="LEDS">`
+        # # # # # 
+        # # . # . 
+        # . # # . 
+        # # # . . 
+        # . . . .
+        `</field><next><block type="device_pause" id="^BO]y#?)]{EDLwaFDUHo"><value name="pause"><shadow type="timePicker" id="eD%N)YoJWG`t(L(Htd2E"><field name="ms">2</field></shadow></value><next><block type="device_show_leds" id="pfhbO?s.8zQ?!R50$Mz5"><field name="LEDS">`
+        # # # # # 
+        # # . # # 
+        # . # . . 
+        # # . . . 
+        # # . . .
+        `</field><next><block type="device_pause" id="{[v=]dP_B!126hL-0m!+"><value name="pause"><shadow type="timePicker" id=",H736[om!;^RE$[5^}X*"><field name="ms">10</field></shadow></value><next><block type="device_show_leds" id="YV$EO%Y4F1aMm)1P52.S"><field name="LEDS">`
+        # # # # # 
+        # # . # # 
+        # . # . # 
+        # # . # . 
+        # # # . .
+        `</field><next><block type="device_pause" id="ez0OggssK^g$kK47T!iF"><value name="pause"><shadow type="timePicker" id="Q)Rn5]P+QJ?nx=lMvP_v"><field name="ms">30</field></shadow></value><next><block type="device_show_leds" id="IXL/W$v{[G7ZC8CalkL$"><field name="LEDS">`
+        # # # # # 
+        # # . # # 
+        # . # . # 
+        # # . # # 
+        # # # # .
+        `</field><next><block type="device_pause" id="!A^h@RqG-Ec:uQsc6]mf"><value name="pause"><shadow type="timePicker" id="a*5]$dkqB_}ax2MB$/_/"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="-m::L,exf=12TNZ4j8L6"><field name="LEDS">`
+        # # # # # 
+        # # . # # 
+        # . # . # 
+        # # . # # 
+        # # # # #
+        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
